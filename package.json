@@ -1,0 +1,17 @@
+{
+  "name": "snow-globe",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "node check.mjs"
+  },
+  "devDependencies": {
+    "@fontsource/lxgw-wenkai-tc": "6.0.0",
+    "esbuild": "0.28.2",
+    "fontverter": "2.1.0",
+    "harfbuzzjs": "1.6.4",
+    "subset-font": "2.10.0",
+    "three": "0.188.0"
+  }
+}
